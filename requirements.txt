@@ -1,0 +1,3 @@
+# 唯一硬依赖：Playwright（浏览器自动化）
+# 其他全用 Python 标准库（http.server / urllib / json / threading / ...）
+playwright>=1.40
